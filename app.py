@@ -1,5 +1,7 @@
 import streamlit as st
 from PIL import Image
+from knowledge import knowledge_base
+from objects import objects
 
 st.set_page_config(
     page_title="RealityLens AI",
